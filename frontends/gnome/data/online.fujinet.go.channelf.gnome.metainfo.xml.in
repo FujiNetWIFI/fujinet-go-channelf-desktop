@@ -81,7 +81,7 @@
     <release version="@PROJECT_VERSION@" date="2026-12-28">
       <description>
         <p>
-          macOS: the Settings window is laid out again, with Machine, Display & Audio, Input, FujiNet and ROMs panes chosen from its toolbar.
+          macOS: the Settings window is laid out again, with Machine, Display &amp; Audio, Input, FujiNet and ROMs panes chosen from its toolbar.
         </p>
       </description>
     </release>
